@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+
+<suite name="All Test Suite">
+    <groups>
+        <run>
+            <include name="Master"></include>
+<!--            <include name="Regression"></include>-->
+<!--            <exclude name="DataDriven"></exclude>-->
+
+        </run>
+    </groups>
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+    <test thread-count="5" name="Account Registration> Test">
+        <parameter name="OS" value="Mac"></parameter>
+        <parameter name="browser" value="chrome"></parameter>
+        <classes>
+            <class name="testCases.TC001_AccountRegistrationTest"/>
+            <class  name="testCases.TC002_AccountLoginTest"/>
+            <class name="testCases.TC003_LoginDDTest"></class>
+        </classes>
+    </test>
+</suite>

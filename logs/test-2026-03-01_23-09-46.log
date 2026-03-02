@@ -1,0 +1,9 @@
+2026-03-01 23:09:47 INFO  Utils:112 - [TestNG] Running:
+  /Users/klondikefinancials/Desktop/HybridFramework/Grouping.xml
+
+2026-03-01 23:09:51 INFO  TC002_AccountLoginTest:16 - *******Test case TC002_AccountLoginTest Started*******
+2026-03-01 23:09:51 INFO  TC002_AccountLoginTest:21 - *******Clicked on My Account*******
+2026-03-01 23:09:51 INFO  TC002_AccountLoginTest:23 - *******Clicked on Login*******
+2026-03-01 23:09:51 INFO  TC002_AccountLoginTest:25 - *******Providing Customer details*******
+2026-03-01 23:09:51 INFO  TC002_AccountLoginTest:29 - *******Validating Assertion *******
+2026-03-01 23:09:52 INFO  TC002_AccountLoginTest:37 - *******Test case TC002_AccountLoginTestt End*******

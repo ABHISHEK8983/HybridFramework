@@ -1,0 +1,14 @@
+2026-03-02 12:37:10 INFO  Utils:112 - [TestNG] Running:
+  /Users/klondikefinancials/Desktop/HybridFramework/Master.xml
+
+2026-03-02 12:37:14 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-03-02 12:37:14 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-03-02 12:37:14 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-03-02 12:37:14 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-03-02 12:37:14 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-03-02 12:37:15 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******
+2026-03-02 12:37:17 INFO  TC002_AccountLoginTest:16 - *******Test case TC002_AccountLoginTest Started*******
+2026-03-02 12:37:17 INFO  TC002_AccountLoginTest:21 - *******Clicked on My Account*******
+2026-03-02 12:37:17 INFO  TC002_AccountLoginTest:23 - *******Clicked on Login*******
+2026-03-02 12:37:17 INFO  TC002_AccountLoginTest:25 - *******Providing Customer details*******
+2026-03-02 12:37:17 INFO  TC002_AccountLoginTest:29 - *******Validating Assertion *******

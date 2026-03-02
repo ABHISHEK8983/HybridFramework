@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+
+<suite thread-count="5" name="All Test Suite" parallel="tests">
+    <test name="Account Registration Test- chrome">
+        <parameter name="OS" value="Mac"></parameter>
+        <parameter name="browser" value="chrome"></parameter>
+        <classes>
+            <class name="testCases.TC001_AccountRegistrationTest">
+            </class>
+        </classes>
+    </test>
+    <test name="Account Registration Test- firefox">
+        <parameter name="OS" value="Mac"></parameter>
+        <parameter name="browser" value="firefox"></parameter>
+        <classes>
+            <class name="testCases.TC001_AccountRegistrationTest">
+            </class>
+        </classes>
+    </test>
+    <test name="Account Registration Test- edge">
+        <parameter name="OS" value="Mac"></parameter>
+        <parameter name="browser" value="edge"></parameter>
+        <classes>
+            <class name="testCases.TC001_AccountRegistrationTest">
+            </class>
+        </classes>
+    </test>
+</suite>
