@@ -1,0 +1,15 @@
+2026-07-02 14:23:38 INFO  Utils:112 - [TestNG] Running:
+  E:\Automation\HybridFramework\HybridFramework\CrossBrowserTesting.xml
+
+2026-07-02 14:23:50 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-07-02 14:23:50 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-07-02 14:23:53 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-07-02 14:23:53 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-07-02 14:23:58 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-07-02 14:23:58 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******
+2026-07-02 14:24:05 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-07-02 14:24:06 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-07-02 14:24:08 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-07-02 14:24:08 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-07-02 14:24:09 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-07-02 14:24:10 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******

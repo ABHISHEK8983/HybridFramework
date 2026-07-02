@@ -14,14 +14,13 @@ public class TC002_AccountLoginTest extends BaseClass {
 
         try {
             logger.info("*******Test case TC002_AccountLoginTest Started*******");
-            HomePage homePage = new HomePage(driver);
-            LoginPage loginPage=new LoginPage(driver);
-            MyAccountPage myAccountPage=new MyAccountPage(driver);
+            HomePage homePage = new HomePage(getDriver());
+            LoginPage loginPage=new LoginPage(getDriver());
+            MyAccountPage myAccountPage=new MyAccountPage(getDriver());
             homePage.clickMyAccountLink();
             logger.info("*******Clicked on My Account*******");
             homePage.clickLoginLink();
             logger.info("*******Clicked on Login*******");
-
             logger.info("*******Providing Customer details*******");
             loginPage.setEmail(prop.getProperty("email"));
             loginPage.setPassword(prop.getProperty("password"));

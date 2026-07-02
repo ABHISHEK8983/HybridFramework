@@ -1,5 +1,6 @@
 package testBase;
 
+import Driver.WebDriverManager;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -7,20 +8,13 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.Platform;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
-import org.openqa.selenium.edge.EdgeDriver;
-import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
-import org.openqa.selenium.safari.SafariDriver;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Parameters;
-
 import java.io.File;
 import java.io.FileInputStream;
-import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -29,15 +23,16 @@ import java.time.Duration;
 import java.util.Date;
 import java.util.Properties;
 
-public class BaseClass {
+public abstract class BaseClass {
 
-    public static WebDriver driver;
+    private static WebDriver driver;
     public Logger logger;
     public Properties prop;
     @Parameters({"OS","browser"})
-    @BeforeClass(groups = {"Sanity","Regression","Master"})
+//    @BeforeClass(groups = {"Sanity","Regression","Master"})
+    @BeforeClass
     public void setup(String OS, String browser) throws MalformedURLException {
-
+        System.out.println("Inside BaseClass setup()");
         try {
             FileInputStream fis = new FileInputStream(".//src//test//resources//config.properties");
             prop = new Properties();
@@ -75,53 +70,36 @@ public class BaseClass {
 
         }
         if (prop.getProperty("execution_env").equalsIgnoreCase("local")) {
-            switch (browser.toLowerCase()) {
-                case "chrome":
-                    ChromeOptions options = new ChromeOptions();
-                    options.setExperimentalOption("excludeSwitches", new String[]{"enable-automation"});
-                    driver = new ChromeDriver(options);
-                    break;
-                case "edge":
-                    driver = new EdgeDriver();
-                    break;
-                case "firefox":
-                    driver = new FirefoxDriver();
-                    break;
-                case "safari":
-                    driver = new SafariDriver();
-                    break;
-                default:
-                    System.out.println("Browser not supported. Please choose Chrome, Edge, or Firefox.");
-                    return;
-            }
+            driver=WebDriverManager.getInstance(browser).getDriver();
+            System.out.println("Browser = " + browser);
+            System.out.println("Driver = " + driver);
         }
-
-        driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get(prop.getProperty("url"));
         driver.manage().window().maximize();
     }
+    public WebDriver getDriver() {
+        return driver;
+    }
 
     @AfterClass(groups = {"Sanity","Regression","Master"})
     public void tearDown() {
-        driver.quit();
+        WebDriverManager.quitBrowser();
     }
 
     public String randomString(){
-        String genearatedString= RandomStringUtils.randomAlphabetic(10);
-        return genearatedString;
+        return RandomStringUtils.randomAlphabetic(10);
     }
     public String randomNumber(){
-        String genearatedNumber=RandomStringUtils.randomNumeric(10);
-        return genearatedNumber;
+        return RandomStringUtils.randomNumeric(10);
     }
     public String randomAlphanumeric(){
         String genearatedString= RandomStringUtils.randomAlphabetic(10);
-        String genearatedNumber=RandomStringUtils.randomNumeric(10);
-        return (genearatedString+genearatedNumber);
+        String generatedNumber =RandomStringUtils.randomNumeric(10);
+        return (genearatedString+ generatedNumber);
     }
 
-    public String captureScreen(String name) {
+    public static String captureScreen(String name) {
 
         String timeStamp=new SimpleDateFormat("yyyyMMddHHmmss").format(new Date());
         TakesScreenshot takesScreenshot= (TakesScreenshot) driver;

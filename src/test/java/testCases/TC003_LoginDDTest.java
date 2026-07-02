@@ -17,9 +17,9 @@ public class TC003_LoginDDTest extends BaseClass {
 
         try {
             logger.info("*******Test case TC003_LoginDDTest Started*******");
-            HomePage homePage = new HomePage(driver);
-            LoginPage loginPage=new LoginPage(driver);
-            MyAccountPage myAccountPage=new MyAccountPage(driver);
+            HomePage homePage = new HomePage(getDriver());
+            LoginPage loginPage=new LoginPage(getDriver());
+            MyAccountPage myAccountPage=new MyAccountPage(getDriver());
             homePage.clickMyAccountLink();
             logger.info("*******Clicked on My Account*******");
             homePage.clickLoginLink();

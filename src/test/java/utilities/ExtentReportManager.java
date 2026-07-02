@@ -64,7 +64,7 @@ public class ExtentReportManager implements ITestListener {
         test.log(Status.INFO, t == null ? "No exception available" : t.getMessage());
 
         try {
-            String imgPath=new BaseClass().captureScreen(result.getName());
+            String imgPath=BaseClass.captureScreen(result.getName());
             test.addScreenCaptureFromPath(imgPath);
         } catch (Exception e) {
             e.printStackTrace();

@@ -14,8 +14,8 @@ public class TC001_AccountRegistrationTest extends BaseClass {
 
         try {
             logger.info("*******Test case TC001_AccountRegistrationTest Started*******");
-            HomePage homePage = new HomePage(driver);
-            AccountRegistrationPage accountRegistrationPage = new AccountRegistrationPage(driver);
+            HomePage homePage = new HomePage(getDriver());
+            AccountRegistrationPage accountRegistrationPage = new AccountRegistrationPage(getDriver());
             homePage.clickMyAccountLink();
             logger.info("*******Clicked on My Account*******");
             homePage.clickRegisterLink();

@@ -2,7 +2,7 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 
 
-<suite thread-count="5" name="All Test Suite" parallel="tests">
+<suite thread-count="3" name="All Test Suite" parallel="tests">
     <test name="Account Registration Test- chrome">
         <parameter name="OS" value="Mac"></parameter>
         <parameter name="browser" value="chrome"></parameter>

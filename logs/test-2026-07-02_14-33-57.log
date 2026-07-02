@@ -1,0 +1,21 @@
+2026-07-02 14:33:59 INFO  Utils:112 - [TestNG] Running:
+  E:\Automation\HybridFramework\HybridFramework\CrossBrowserTesting.xml
+
+2026-07-02 14:34:09 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-07-02 14:34:11 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-07-02 14:34:13 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-07-02 14:34:13 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-07-02 14:34:21 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-07-02 14:34:21 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******
+2026-07-02 14:34:32 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-07-02 14:34:35 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-07-02 14:34:36 INFO  TC001_AccountRegistrationTest:16 - *******Test case TC001_AccountRegistrationTest Started*******
+2026-07-02 14:34:37 INFO  TC001_AccountRegistrationTest:20 - *******Clicked on My Account*******
+2026-07-02 14:34:38 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-07-02 14:34:38 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-07-02 14:34:38 INFO  TC001_AccountRegistrationTest:22 - *******Clicked on Register*******
+2026-07-02 14:34:38 INFO  TC001_AccountRegistrationTest:24 - *******Providing Customer details*******
+2026-07-02 14:34:40 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-07-02 14:34:40 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******
+2026-07-02 14:34:43 INFO  TC001_AccountRegistrationTest:34 - *******Validating Assertion *******
+2026-07-02 14:34:43 INFO  TC001_AccountRegistrationTest:42 - *******Test case TC001_AccountRegistrationTest End*******
